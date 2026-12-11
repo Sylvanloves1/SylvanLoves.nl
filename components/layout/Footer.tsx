@@ -1,4 +1,5 @@
 import { Github, Linkedin, Mail } from "lucide-react";
+import Link from "next/link";
 import { SITE_CONFIG, SOCIAL_LINKS } from "@/lib/constants";
 
 export default function Footer() {
@@ -19,6 +20,9 @@ export default function Footer() {
 
           {/* Right: Social Links */}
           <div className="flex items-center space-x-4">
+            <Link href="/privacy" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+              Privacy policy
+            </Link>
             <a
               href={SOCIAL_LINKS.linkedin}
               target="_blank"

@@ -11,6 +11,9 @@ A modern, code-themed portfolio website built with Next.js 14, TypeScript, and T
 - **Contact Form**: Integrated contact form with email notifications
 - **Responsive Design**: Fully responsive across all devices
 - **SEO Optimized**: Comprehensive metadata and semantic HTML
+- **Privacy Policy**: Public `/privacy` page for the website and the current first phase of apps by Sylvan Loves, linked from the footer and styled for light and dark mode.
+
+The privacy policy describes local app storage, Vercel hosting, Formspree contact processing, retention and privacy rights. Review it before introducing new app data processing and keep store privacy disclosures consistent with actual app behavior. After deployment, use `https://<your-production-domain>/privacy` as the privacy policy URL in store listings and link it inside the apps. The page itself does not deploy the website or configure app store disclosures.
 
 ## Tech Stack
 
